@@ -38,7 +38,7 @@ export const cardNote = {
   salutation: "G'mom,",
   blocks: [
     "Of all the gifts we've ever opened, the one we treasure most is you.",
-    'Thank you for the stories, the laughter, the meals, and the love that has always held the Truitts together.',
+    'Thank you for the stories, the laughter, the meals, and the love that has always drawn us near.',
     'Being together with you is what makes it feel most like Christmas.',
     'We love you more than words can say.',
   ],
@@ -63,19 +63,19 @@ export const morningCaption = 'One of the best parts of Christmas is having all 
 export const ornaments: { title: string; text: string; color: string; pattern: string }[] = [
   {
     title: 'Your Laugh',
-    text: "It's one of our favorite sounds—and it usually gets the rest of us laughing too.",
+    text: "It's one of our favorite sounds—and it can get the rest of us laughing too.",
     color: 'berry',
     pattern: 'stars',
   },
   {
     title: 'Your Stories',
-    text: "We love hearing the ones we've heard before as much as the new ones.",
+    text: "We love hearing them all - both new and old.",
     color: 'gold',
     pattern: 'stripes',
   },
   {
     title: 'Your Kindness',
-    text: 'You notice when someone could use a hand, and you step in without making a fuss about it.',
+    text: 'You notice when someone could use encouragement, and you treat everyone with great care in all situations.',
     color: 'pine',
     pattern: 'dots',
   },
@@ -105,7 +105,7 @@ export const ornaments: { title: string; text: string; color: string; pattern: s
   },
   {
     title: 'Your Sense of Fun',
-    text: "You can find the funny side of things, and you don't mind a little teasing.",
+    text: "You can find something to enjoy or appreciate in any situation.",
     color: 'cream',
     pattern: 'stars',
   },
@@ -117,19 +117,19 @@ export const ornaments: { title: string; text: string; color: string; pattern: s
   },
   {
     title: 'Your Hugs',
-    text: 'A hug from you has a way of making a hard day feel a little more manageable.',
+    text: 'A hug from you has a way of making a hard day feel better.',
     color: 'gold',
     pattern: 'dots',
   },
   {
     title: 'Your Listening',
-    text: "You hear people out, and you make it easy to say what's actually on our minds.",
+    text: "You hear people out, and you make it easy to say what's on our minds.",
     color: 'pine',
     pattern: 'snow',
   },
   {
     title: 'Your Love',
-    text: 'It shows in the ordinary things: the check-ins, the hugs, the way you make time for us.',
+    text: 'It shows in the ordinary things: the conversations, the hugs, the way you make time for us.',
     color: 'berry',
     pattern: 'stars',
   },
