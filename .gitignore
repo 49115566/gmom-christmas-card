@@ -1,0 +1,19 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+tools/build
+.DS_Store
+
+# Source photos stay local; the metadata-stripped copies in public/media are
+# what get built and deployed. (Rebuild them with tools/prepare_images.py.)
+IMG_2960.jpeg
+IMG_2976.jpeg
+
+# local tooling artifacts
+__pycache__/
+*.pyc
+*.swp
+*.swo
